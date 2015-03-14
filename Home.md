@@ -6,8 +6,8 @@ For now, I’m putting all information on one page. We can split off separate pa
 
 ## Resources related to <i>Sorry!</i> ##
 
-  * [&lt;i&gt;Sorry!&lt;/i&gt; (game) – Wikipedia](https://en.wikipedia.org/wiki/Sorry!_%28game%29)
-  * [&lt;i&gt;Sorry!&lt;/i&gt; on BoardGameGeek](http://boardgamegeek.com/boardgame/2407/sorry)
+  * [<i>Sorry!</i> (game) – Wikipedia](https://en.wikipedia.org/wiki/Sorry!_%28game%29)
+  * [<i>Sorry!</i> on BoardGameGeek](http://boardgamegeek.com/boardgame/2407/sorry)
   * [English rules (pdf) 2003 – Hasbro website](http://www.hasbro.com/common/documents/dad288711c4311ddbd0b0800200c9a66/46ACC68319B9F36910005BB69E429D41.pdf)
 
 ## Avoiding copyright and trademark infringement ##
