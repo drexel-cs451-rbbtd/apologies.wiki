@@ -1,9 +1,5 @@
 For now, I’m putting all information on one page. We can split off separate pages later if need be.
 
-## Team member availability ##
-
-[The time-availability poll we took on Doodle](http://doodle.com/zn55x6zpmcuw5qea5n2pfyef/admin#table)
-
 ## Resources related to <i>Sorry!</i> ##
 
   * [<i>Sorry!</i> (game) – Wikipedia](https://en.wikipedia.org/wiki/Sorry!_%28game%29)
@@ -33,3 +29,7 @@ These restrictions are not too onerous, so I think we should follow them. That w
 When a piece is bumped, the bumped piece is animated sliding (translating) to its Start. Also animate pieces moving on the board due to cards (move forward, move backward, swap) or due to slides on the board.
 
 In our mockups (slide prototypes), we drew the actions below the board. We said that we will consider putting the actions at the center bottom on top of the board in the real game. That would put the actions closer to the card they are related to and make more efficient use of space. However, there might not be enough space on the board for the most complex action we have – we’ll need to check.
+
+## Team member availability ##
+
+[The time-availability poll we took on Doodle](http://doodle.com/zn55x6zpmcuw5qea5n2pfyef/admin#table)
